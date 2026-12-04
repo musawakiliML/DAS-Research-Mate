@@ -1,7 +1,7 @@
 [tool.poetry]
 name = "das-research-mate"
 version = "0.1.0"
-description = ""
+description = "Build a private, offline AI research assistant that helps researchers understand scientific papers, capture research ideas, and organize knowledge."
 authors = ["Musa Adamu Wakili <musawakiliml@hotmail.com>"]
 readme = "README.md"
 
@@ -10,6 +10,9 @@ python = "^3.11"
 fastapi = "^0.165.0"
 requests = "^2.34.2"
 pydantic-settings = "^2.16.3"
+langchain = "^1.5.2"
+ollama = "^0.6.3"
+streamlit = "^1.67.0"
 
 
 [build-system]
