@@ -1,4 +1,5 @@
 import ollama
+import json
 
 history =[
     {
@@ -14,6 +15,10 @@ while True:
     
     if user_input.lower() in ("exit", "quit", "bye"):
         print("Exiting the chat. Goodbye!")
+        
+        with open("chat_history.json", "w") as f:
+            json.dump(history, f, indent=4)
+            
         break
     
     history.append(
