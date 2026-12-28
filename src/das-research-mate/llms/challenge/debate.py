@@ -2,7 +2,6 @@ import json
 
 import ollama
 
-
 model_a_system = [
     {
         "role": "system",
