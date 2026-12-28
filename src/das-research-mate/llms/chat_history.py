@@ -1,5 +1,6 @@
-import ollama
 import json
+
+import ollama
 
 history =[
     {
